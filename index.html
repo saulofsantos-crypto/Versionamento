@@ -1,1 +1,60 @@
 Versionamento
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+   <!-- Define o tipo de documento como HTML5 e indica que o idioma da página é português do Brasil -->
+
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Define o conjunto de caracteres como UTF-8 (permite acentos e caracteres especiais) -->
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Faz a página se adaptar ao tamanho da tela -->
+
+
+  <title>Gerador de Senhas Personalizadas</title>
+  <!-- Define o título que aparece na aba do navegador -->
+
+
+  <link rel="stylesheet" href="style_PF.css" />
+  <!-- Conecta o arquivo externo de estilo CSS (responsável pela aparência da página) -->
+</head>
+
+
+<body>
+  <!-- Tudo que o usuário vê na tela fica dentro do <body> -->
+
+
+  <div class="container">
+    <!-- Cria um container (caixa) que agrupa os elementos da página -->
+   
+    <h1>Gerador de Senhas Personalizadas</h1>
+    <!-- Título principal da página -->
+
+
+    <label for="length">Tamanho da senha:</label>
+    <!-- Texto que indica a função do campo de entrada -->
+   
+    <input type="number" id="length" min="6" max="16" value="8" />
+    <!-- Campo para o usuário escolher o tamanho da senha (mínimo 6, máximo 16, padrão 8) -->
+
+
+    <button id="generateBtn">Gerar Senha</button>
+    <!-- Botão que chama a função no JavaScript para gerar uma senha se clicado -->
+
+
+    <p><strong>Senha gerada:</strong></p>
+    <!-- Texto fixo que avisa onde o resultado vai aparecer -->
+
+
+    <p id="result" class="result"></p>
+    <!-- Parágrafo vazio que será preenchido dinamicamente com a senha gerada pelo JavaScript -->
+  </div>
+
+
+  <script src="script_PF.js"></script>
+  <!-- Conecta o arquivo JavaScript externo que contém a lógica do gerador de senhas -->
+</body>
+</html>
